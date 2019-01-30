@@ -18,5 +18,5 @@ To find out more about converter working principles please see wiki page “How 
 ## Build and Run 
 You can see C++ converter source code, find source codes by following this link [https://github.com/metahashorg/metahash-erc20-exchange/tree/master/src](https://github.com/metahashorg/metahash-erc20-exchange/tree/master/src) 
 
-Having cloned the repository you can build and run meta_erc_convert converter, see Build and Run section.
+Having cloned the repository you can build and run meta_erc_convert converter, see [Build-and-Run](https://github.com/metahashorg/metahash-erc20-exchange/wiki/Build-and-Run) section.
 
